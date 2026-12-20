@@ -52,6 +52,8 @@ Manifesto should feel like a premium personal journal, not a conventional AI cha
 ### Design Principles
 
 - Mobile-first responsive design.
+- Apply mobile-first layouts to every current and future feature on phones, tablets and laptops. Adapt typography, spacing and layout to the available width.
+- Keep controls touch-friendly and keyboard accessible. Allow natural vertical scrolling without clipping content or introducing horizontal page overflow.
 - Soft pastel backgrounds.
 - Rounded cards and subtle animations.
 - Generous whitespace.
@@ -96,6 +98,7 @@ For every assigned task:
 3. Identify files that need modification.
 4. Implement only the requested functionality.
 5. Validate the implementation.
+   For UI changes, check phone, tablet and laptop widths, including 320, 375, 390, 768, 1024, 1280 and 1440 CSS pixels. Report any widths that still need manual verification.
 6. Summarize changes and explain important code.
 7. Suggest a conventional Git commit message.
 

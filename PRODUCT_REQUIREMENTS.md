@@ -49,7 +49,11 @@ FR08: Basic context-aware personalization.
 
 ## 7. Non-Functional Requirements
 
-NFR01: Mobile-responsive interface.
+NFR01: Every current and future feature must use a mobile-first,
+responsive layout across phones, tablets and laptops. Text and controls
+must remain readable and accessible as the viewport changes, with
+touch-friendly targets, natural vertical scrolling, no clipped content
+and no horizontal page overflow.
 NFR02: Secure authentication and data access.
 NFR03: Protection of personal user information.
 NFR04: Accessible and intuitive design.
@@ -65,6 +69,8 @@ NFR06: Graceful handling of AI service failures.
 - Stories can be saved and retrieved.
 - Journal entries persist across sessions.
 - Application works on desktop and mobile.
+- Each screen passes responsive checks at widths of 320, 375, 390,
+  768, 1024, 1280 and 1440 CSS pixels.
 
 ## 9. Out of Scope
 
