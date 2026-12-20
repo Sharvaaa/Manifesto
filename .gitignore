@@ -1,0 +1,22 @@
+# Node.js and Next.js
+node_modules/
+.next/
+out/
+
+# Python environments and caches
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local secrets and shareable templates
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+._*
